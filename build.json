@@ -1,0 +1,98 @@
+{
+  "built_at": "2026-12-02T13:10:52.960Z",
+  "pages": 8,
+  "files": [
+    {
+      "path": "assets/care-hero.webp",
+      "sha256": "9d1eede553041b830ccea851ea44ee5467d5b5850ee140124f5b9b704ec29497"
+    },
+    {
+      "path": "assets/care-journey.webp",
+      "sha256": "b2e6fcd1489f6773e8408b4f9b9122f0d4ad7742fe22d989b4c215a421dec1ce"
+    },
+    {
+      "path": "assets/held-logo.svg",
+      "sha256": "ca4cbe92ebf67430a92daf4d4ea3dda3a3055268861cd9767d36a5cb816417ea"
+    },
+    {
+      "path": "comunidade.html",
+      "sha256": "33b78cafb10c403c4a8ff96d1701069bbbf19cce2d17e6db471bab58f7085b1b"
+    },
+    {
+      "path": "data-store.js",
+      "sha256": "3fb2ed81366bf05d6d2bae85adb8572b41123e40ffaa1dbdf85f59a42b9c4161"
+    },
+    {
+      "path": "editorial.css",
+      "sha256": "25366431668435cd922f9d684bcf57b2fc5a40d5cec0ac46eccc202b1936d80a"
+    },
+    {
+      "path": "editorial.js",
+      "sha256": "e01e870c30487db9c0932937fc964954bd3e7bdc24077a64b8634ebe6fa52a30"
+    },
+    {
+      "path": "historia.html",
+      "sha256": "6ac6491400fc6a1f49d37f9c10f8b2c1507e57262ef8cf3b4685f743e497d28d"
+    },
+    {
+      "path": "home.css",
+      "sha256": "86e7f06d8dee3fe9018d31465df4a8498b7eee77567f8ddbf52679ca74f6c2c6"
+    },
+    {
+      "path": "home.js",
+      "sha256": "ab5e9e03f6c6713c27360231a4222d887bec8d6d2c853728f93f67504da24504"
+    },
+    {
+      "path": "index.html",
+      "sha256": "af80e199b091d575c40f5a09265221fa9da556a407518263720fb41e885bb770"
+    },
+    {
+      "path": "key.css",
+      "sha256": "be4fd47ba11ba4796d097901e7ef33bee0a7ed42f392683fcd1b275d942d3dae"
+    },
+    {
+      "path": "key.html",
+      "sha256": "c63fa99c6f26af74720894513b53bb852d9abe160bb081ba97b51acaf503c074"
+    },
+    {
+      "path": "key.js",
+      "sha256": "93385576c3654c12c447cc3aa8d9b99d966aa9a7a4f1c80a69f1dc2c33ebd6f6"
+    },
+    {
+      "path": "platform.css",
+      "sha256": "25fb7520c7168e0546644320310fa916455af09bc9f1ba9d6f9151e886049864"
+    },
+    {
+      "path": "platform.html",
+      "sha256": "39eb36fa161638b3251064248effde0dbf64690ad229e8ce027936aeb7665901"
+    },
+    {
+      "path": "platform.js",
+      "sha256": "81f4f7037aaacaf9a5cada57df3050ed00adca5d87722314d3c40f3caf6cbfbe"
+    },
+    {
+      "path": "portal.html",
+      "sha256": "6f4776c8669524a09d2072bfb592f4a77a52a542157cdbbd24732af890861c5c"
+    },
+    {
+      "path": "privacidade.html",
+      "sha256": "d4ad22feb36d311e81a6cbc325214b4c6862abc693f6538091e5df030f7c43fc"
+    },
+    {
+      "path": "publicos.html",
+      "sha256": "df16f86b87eecec523a48e918030ea5533f0607216b7bace7143c69c96c4d7c4"
+    },
+    {
+      "path": "site-config.js",
+      "sha256": "68c1889d4c47ca7a4991f71469359de493b2288ff968461fe183e15b5fc5bcb2"
+    },
+    {
+      "path": "site.js",
+      "sha256": "2978d37782bde8239d4ef9f4138dce55f46b9bbcc1c93079183b12a73a88f4ca"
+    },
+    {
+      "path": "styles.css",
+      "sha256": "5a230bdc87a99d646da9b14a4e0c8fcb094c566b8af15dfc60dff4f4f4f8594f"
+    }
+  ]
+}

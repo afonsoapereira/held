@@ -21,4 +21,3 @@ Os registos são guardados no navegador de cada visitante. Não há contas nem s
 Não adicionar cópias de segurança com dados pessoais a este repositório. Os serviços de newsletter, contactos e vídeo permanecem dependentes da configuração existente em `site-config.js`.
 
 As imagens ilustrativas foram criadas com IA e estão identificadas no site.
-
